@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Data files (too large for GitHub)
+data/
+*.npy
+*.h5
+*.hdf5
+
+# Model files (too large for GitHub)
+models/
+
+# Pickle files in root (keep ones in results/)
+/model_info.pkl
+/training_history.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+env/
+.env/
+
+# Misc
+allfiles.txt
+.qodo/

@@ -1,30 +1,29 @@
 ISL Sign Recognition - Misclassification Analysis
 =======================================================
-Generated on: 2025-06-18 15:02:26
+Generated on: 2026-03-27 13:35:09
 
-Total misclassifications: 184
-Misclassification rate: 0.1579
+Total misclassifications: 60
+Misclassification rate: 0.0708
 
 Top Misclassifications (High Confidence Errors):
 --------------------------------------------------
-1. Sample 96: True: head pain, Predicted: normal, Confidence: 0.9793
-2. Sample 109: True: sneeze, Predicted: cold, Confidence: 0.9709
-3. Sample 507: True: fever, Predicted: cold, Confidence: 0.9690
-4. Sample 455: True: sneeze, Predicted: cold, Confidence: 0.9667
-5. Sample 179: True: sneeze, Predicted: cold, Confidence: 0.9647
-6. Sample 1022: True: sneeze, Predicted: cold, Confidence: 0.9616
-7. Sample 777: True: sneeze, Predicted: cough, Confidence: 0.9613
-8. Sample 885: True: sneeze, Predicted: cold, Confidence: 0.9591
-9. Sample 556: True: head pain, Predicted: normal, Confidence: 0.9547
-10. Sample 502: True: pain, Predicted: normal, Confidence: 0.9341
-11. Sample 409: True: fever, Predicted: normal, Confidence: 0.9266
-12. Sample 619: True: sneeze, Predicted: cold, Confidence: 0.9106
-13. Sample 308: True: sneeze, Predicted: cold, Confidence: 0.9038
-14. Sample 787: True: sneeze, Predicted: cold, Confidence: 0.9002
-15. Sample 452: True: sneeze, Predicted: cold, Confidence: 0.8951
-16. Sample 668: True: sneeze, Predicted: cold, Confidence: 0.8910
-17. Sample 225: True: sneeze, Predicted: cold, Confidence: 0.8899
-18. Sample 261: True: sneeze, Predicted: cold, Confidence: 0.8894
-19. Sample 505: True: sneeze, Predicted: cold, Confidence: 0.8857
-20. Sample 59: True: sneeze, Predicted: cold, Confidence: 0.8834
-
+1. Sample 224: True: sneeze, Predicted: cold, Confidence: 0.9919
+2. Sample 322: True: sneeze, Predicted: cold, Confidence: 0.9882
+3. Sample 158: True: sneeze, Predicted: cold, Confidence: 0.9812
+4. Sample 651: True: sneeze, Predicted: cold, Confidence: 0.9752
+5. Sample 637: True: cough, Predicted: cold, Confidence: 0.9738
+6. Sample 383: True: sneeze, Predicted: cold, Confidence: 0.9715
+7. Sample 172: True: cough, Predicted: cold, Confidence: 0.9706
+8. Sample 176: True: head pain, Predicted: fever, Confidence: 0.9464
+9. Sample 376: True: head pain, Predicted: fever, Confidence: 0.9451
+10. Sample 408: True: sneeze, Predicted: cold, Confidence: 0.9200
+11. Sample 284: True: head pain, Predicted: fever, Confidence: 0.8949
+12. Sample 263: True: head pain, Predicted: fever, Confidence: 0.8827
+13. Sample 316: True: normal, Predicted: cold, Confidence: 0.8766
+14. Sample 501: True: sneeze, Predicted: cold, Confidence: 0.8756
+15. Sample 646: True: fever, Predicted: cough, Confidence: 0.8686
+16. Sample 704: True: cough, Predicted: cold, Confidence: 0.8545
+17. Sample 728: True: head pain, Predicted: sneeze, Confidence: 0.8508
+18. Sample 84: True: sneeze, Predicted: cold, Confidence: 0.8263
+19. Sample 599: True: sneeze, Predicted: cold, Confidence: 0.8069
+20. Sample 635: True: sneeze, Predicted: fever, Confidence: 0.7857
